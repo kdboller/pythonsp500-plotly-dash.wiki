@@ -8,4 +8,6 @@ Welcome to the pythonsp500-plotly-dash wiki!
 * flask db migrate -m "added owners" -- note that this is if you've already run migrations.
 * flask db upgrade
 
+**Other FLASK uses**
+* pip install flask -bcrypt
 
